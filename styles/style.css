@@ -5,11 +5,9 @@
     background-repeat: no-repeat;
     background-size: cover;
     background-color: var(--bg-page);
-    display: grid;
+    display: flex;
     justify-self: center;
-    grid-template-columns: 1fr;
-    min-inline-size: 375px;
-    max-inline-size: 1024px;
+    margin: 0;
 }
 
 
