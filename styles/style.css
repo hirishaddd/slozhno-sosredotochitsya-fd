@@ -1,13 +1,12 @@
 .page {
     background-image:var(--bg-image-header) ;
-    min-height: 100vh;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
     background-color: var(--bg-page);
-    display: flex;
-    justify-self: center;
-    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    
 }
 
 

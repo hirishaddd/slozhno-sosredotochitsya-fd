@@ -1,6 +1,6 @@
 /*Кнопки заголовок описание */
 .header {
-    max-height: 100vh;
+    min-height: 100vh;
     min-width: 375px;
     display: grid;
     grid-template-columns: 1fr;
@@ -20,7 +20,8 @@
 }
 
 .header__theme-menu-list {
-    display: grid;
+    display: flex;
+    flex-direction: column;
     justify-items: end;
     gap: var(--gap-button);
     list-style: none;
@@ -30,8 +31,6 @@
 
 .header__theme-menu {
     display: grid;
-    grid-column: 1;
-    grid-row: 1;
     justify-self: end;
     align-self: center;
     font-family: var(--font-main);
@@ -66,20 +65,75 @@
 }
 
 .header__descriotion {
-    width: calc(100vw - 10px*2);
+    max-width: calc(90%-40px);
     font-family: var(--font-main);
     font-size: var(--font-size-main);
     font-weight: var(--bold-style);
     background-color: var(--bg-color-elemetn);
-    margin-top: 10px;
-    max-height: 117px;
+    overflow: hidden;
+    max-height: min-content;
     display: grid;
     align-self: center;
     justify-self: center;
 }
 
-@media (width <= 375px) {
+@media (max-width: 375px) {
     .header {
         height: 668px;
+    }
+}
+
+@media (min-width: 376px) {
+    .header {
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 376px) and (max-width:1024px) {
+
+       .header__descriotion {
+        width: 50%;
+        justify-self: end;
+    }
+}
+
+@media (min-width: 1024px) {
+    .header__heading {
+        font-size: var(--font-size-desktop);
+    }
+
+    .header__theme-menu {
+        align-self: start;
+        justify-self: center;
+    }
+
+    .header__theme-menu-list {
+        display: flex;
+        flex-direction: row;
+    }
+
+       .header__descriotion {
+        width: 50%;
+        justify-self: end;
+    }
+
+        .header__heading {
+        font-size: var(--font-size-desktop);
+    }
+}
+
+@media (max-width:768px) {
+    .header__descriotion {
+        width: 100%;
+    }
+
+    .header__heading {
+        font-size: var(--font-size-modile);
+    }
+}
+
+@media (min-width:768px) {
+    .header__heading {
+        font-size: var(--font-size-desktop);
     }
 }

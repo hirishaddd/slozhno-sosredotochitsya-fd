@@ -1,1 +1,28 @@
 /* отдельный файл для секций с текстовым содержаний для описание отдельныйх грид-лайотов*/
+.main {
+    display: grid;
+    grid-template-columns: 1;
+    font-family: var(--font-main);
+    font-size:var(--font-size-main)
+}
+.section {
+    margin-top: 50px;
+    display: flex
+}
+
+.section__heading {
+    font-family:inherit;
+    font-size:inherit;
+    font-weight:var(--bold-style) ;
+    color:var(--color-button-text);
+}
+
+.string-text {
+    color:var(--text-color-content);
+    background-color: var(--bg-color-elemetn);
+    min-width: max-content;
+}
+
+.main-text {
+    color:var(--color-text);
+}
