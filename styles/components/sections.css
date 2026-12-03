@@ -1,28 +1,78 @@
 /* отдельный файл для секций с текстовым содержаний для описание отдельныйх грид-лайотов*/
 .main {
     display: grid;
-    grid-template-columns: 1;
+    grid-template-columns: 1fr;
+    max-inline-size: 100%;
     font-family: var(--font-main);
-    font-size:var(--font-size-main)
+    font-size:var(--font-size-main);
+    margin:var(--margin-main);
 }
+
 .section {
-    margin-top: 50px;
-    display: flex
+    margin-top: var(--margin-section-top);
+    gap:var(--gap-section-element);
+    display: grid;
+    grid-template-columns: 1fr;
 }
 
 .section__heading {
     font-family:inherit;
     font-size:inherit;
-    font-weight:var(--bold-style) ;
+    font-weight:var(--bold-style);
     color:var(--color-button-text);
+    margin-block: 0px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap:var(--gap-button-content);
+    max-width: 100%;
 }
 
 .string-text {
     color:var(--text-color-content);
     background-color: var(--bg-color-elemetn);
-    min-width: max-content;
+    max-width:100%;
+    margin-block: 0px;
 }
 
 .main-text {
     color:var(--color-text);
+    margin-block: 0px;
+}
+
+.sub__heading {
+    font-weight: var(--bold-style);
+    max-height: min-content;
+}
+
+@media (min-width: 768px) {
+    .section:nth-child(odd) {
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .section:nth-child(odd) .section__heading {
+        grid-column: 1;
+        grid-row: 1 / -1;
+    }
+
+    .section:nth-child(odd) .content,
+    .section:nth-child(odd) .sub__heading {
+        grid-column: 2;
+    }
+
+    .section:nth-child(even) {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .section:nth-child(even) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .section:nth-child(even) .section__heading {
+        grid-column: 1 / -1;
+    }
 }

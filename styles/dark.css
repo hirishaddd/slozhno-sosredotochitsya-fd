@@ -3,7 +3,7 @@
 :root.theme-dark {
 
   --heading-color:#DB00FF;
-  --color-text:#FFFFFF;
+  --color-text:#F1B2CE;
   --bg-color-elemetn:#FF0070;
   --bg-page:#000028;
   --bg-image-header:url(/images/cover-image-dark.png);
@@ -15,7 +15,7 @@
 @media (prefers-color-scheme: dark) {
   :root.theme-dark {
   --heading-color:#DB00FF;
-  --color-text:#FFFFFF;
+  --color-text:#F1B2CE;
   --bg-color-elemetn:#FF0070;
   --bg-page:#000028;
   --bg-image-header:url(/images/cover-image-dark.png);

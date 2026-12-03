@@ -17,7 +17,9 @@
   --margin-section-top:50px;
   --gap-section-element:20px;
   --padding-button:1.5px 13px;
-  --gap-button:10px;
+  --gap-button-content:10px;
+  --margin-main:0px 10px;
+
 
   --text-shadow:4px 4px 0 var(--bg-color-elemetn);
 

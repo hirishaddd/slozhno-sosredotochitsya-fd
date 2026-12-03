@@ -47,3 +47,17 @@ html.theme-dark span.rec::after {
     margin-left: 10px;
 }
 
+.link {
+    text-decoration: none;
+    text-shadow: 2px 2px 0 var(--bg-color-elemetn);
+    border-bottom: 1px solid transparent;
+    color: var(--color-text);
+}
+
+.link:hover {
+    border-bottom: 1px solid var(--color-text);
+}
+
+.link:focus-visible {
+    outline: 1px solid var(--color-text);
+}

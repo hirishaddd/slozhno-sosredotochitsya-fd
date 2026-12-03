@@ -1,1 +1,26 @@
 /* Отдельный файл для подвала сайта */
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+    margin-top: var(--margin-section-top);
+}
+
+.footer__heading {
+    font-family: var(--font-main);
+    font-size: var(--font-size-modile);
+    font-weight: var(--bold-style);
+    color: var(--heading-color);
+    text-shadow: 4px 4px 0 var(--bg-color-elemetn);
+    line-height: var(--line-height-heading);
+    text-align: center;
+    margin-block: 0;
+}
+
+@media (min-width: 768px) {
+    .footer__heading {
+        font-size: var(--font-size-desktop);
+    }
+}

@@ -1,12 +1,7 @@
 .page {
-    background-image:var(--bg-image-header) ;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-color: var(--bg-page);
     display: grid;
     grid-template-columns: 1fr;
-    
+    background-color: var(--bg-page);
 }
 
 
