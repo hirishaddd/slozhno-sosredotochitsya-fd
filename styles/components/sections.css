@@ -5,6 +5,7 @@
     max-inline-size: 100%;
     font-family: var(--font-main);
     font-size:var(--font-size-main);
+    --margin-main:40px;
     margin:var(--margin-main);
 }
 
@@ -66,6 +67,10 @@
 
     .section:nth-child(even) {
         grid-template-columns: 1fr;
+    }
+
+    .main {
+        margin:var(--margin-main)
     }
 }
 
