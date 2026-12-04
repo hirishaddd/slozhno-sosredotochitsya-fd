@@ -1,6 +1,6 @@
 /*Кнопки заголовок описание */
 .header {
-    min-height: 100vh;
+    height: 100vh;
     min-width: 375px;
     display: grid;
     grid-template-columns: 1fr;
