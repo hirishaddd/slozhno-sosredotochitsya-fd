@@ -1,7 +1,7 @@
 /*Кнопки заголовок описание */
 .header {
     height: 100vh;
-    min-width: 375px;
+    min-width: 355px;
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 1fr max-content 1fr;
@@ -22,17 +22,18 @@
     line-height: var(--line-height-heading);
     text-shadow:4px 4px 0 var(--bg-color-elemetn);
     margin: 0;
-    padding-left: 10px;
+    padding: 0px 10px 10px 0px;
+
 }
 
 .header__theme-menu-list {
     display: flex;
     flex-direction: column;
-    justify-items: end;
+    justify-items: center;
     gap: var(--gap-button-content);
     list-style: none;
-    margin-bottom: 12px;
-    margin-right: 10px;
+    margin-block: 0;
+    padding-inline: 0;
 }
 
 .header__theme-menu {
@@ -40,7 +41,7 @@
     justify-self: end;
     align-self: center;
     font-family: var(--font-main);
-    margin: 0;
+    padding-top: 10px;
 }
 
 .header__theme-menu-button {
@@ -71,12 +72,12 @@
 }
 
 .header__descriotion {
-    max-width: calc(90%-40px);
     font-family: var(--font-main);
     font-size: var(--font-size-main);
     font-weight: var(--bold-style);
     background-color: var(--bg-color-elemetn);
-    margin: 0 10px;
+    color: var(--description-color);
+    margin:0px 10px 30px 0px ;
     overflow: hidden;
     max-height: min-content;
     display: grid;
@@ -104,12 +105,20 @@
     }
 
     .header__descriotion {
-        width: 50%;
+        width: calc(50% - 10px);
         justify-self: end;
     }
 }
 
 @media (min-width: 1024px) {
+    .header {
+        min-height: 768px;
+    }
+
+    .header__heading {
+        justify-self: start;
+    }
+
     .header__theme-menu {
         align-self: start;
         justify-self: center;

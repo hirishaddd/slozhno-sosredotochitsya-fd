@@ -10,12 +10,16 @@
   --color-button-text:#353430;
   --color-border-hover:rgba(53, 52, 48 ,  0.4);
   --text-color-content:#353430;
+  --description-color:#353430;
   --bg-image-header:url("/images/cover-image-light.png");
   --line-height-heading:82.5%;
 
   --margin-header:10px 10px 0px 10px;
   --margin-section-top:50px;
+  --margin-section-custom:80px;
+  --margin-section-top-desktop:80px;
   --gap-section-element:20px;
+  --gap-custom:20px;
   --padding-button:1.5px 13px;
   --gap-button-content:10px;
   --margin-main:0px 10px;

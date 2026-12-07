@@ -1,6 +1,6 @@
 /* Отдельный файл для стилей секции с изображениями */
 .gallery {
-    margin-top: var(--margin-section-top);
+    margin-top: var(--margin-section-custom);
     display: grid;
     gap: var(--gap-section-element);
     grid-template-columns: 1fr;
