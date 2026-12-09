@@ -9,7 +9,7 @@
   --bg-color-elemetn:#FF8DCB;
   --heading-color:#FFC2E6;
   --bg-page:#FFF1F7;
-  --bg-image-header:url("/images/cover-image-light.png");
+  --bg-image-header:url("../images/cover-image-light.png");
   --color-button-text:#353430;
   --color-border-hover:rgba(53, 52, 48 ,  0.4);
   --text-color-content:#353430;
@@ -22,12 +22,13 @@
   --bg-color-elemetn:#FF8DCB;
   --heading-color:#FFC2E6;
   --bg-page:#FFF1F7;
-  --bg-image-header:url("/images/cover-image-light.png");
+  --bg-image-header:url("../images/cover-image-light.png");
   --color-button-text:#353430;
   --color-border-hover:rgba(53, 52, 48 ,  0.4);
   --text-color-content:#353430;
   --description-color:#353430;
 }
+
 }
 
 .rec {

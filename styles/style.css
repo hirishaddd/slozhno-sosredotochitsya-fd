@@ -2,6 +2,12 @@
     display: grid;
     grid-template-columns: 1fr;
     background-color: var(--bg-page);
+    background-image:var(--bg-image-header) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
 }
 
 

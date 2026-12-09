@@ -2,23 +2,18 @@
 .header {
     height: 100vh;
     min-width: 355px;
+    min-height: 668px;
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows: 1fr max-content 1fr;
     position: relative;
-    overflow: hidden;
-    background-image:var(--bg-image-header) ;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: fixed;
 }
 
 .header__heading {
     align-self: center;
     font-size: var(--font-size-modile);
     color: var(--heading-color);
-    font-family: var(--font-main);
+    font-family: var(--font-main ,"IBM Plex mono");
     line-height: var(--line-height-heading);
     text-shadow:4px 4px 0 var(--bg-color-elemetn);
     margin: 0;
@@ -40,7 +35,7 @@
     display: grid;
     justify-self: end;
     align-self: center;
-    font-family: var(--font-main);
+    font-family: var(--font-main ,"IBM Plex mono");
     padding-top: 10px;
 }
 
@@ -72,13 +67,12 @@
 }
 
 .header__descriotion {
-    font-family: var(--font-main);
+    font-family: var(--font-main ,"IBM Plex mono");
     font-size: var(--font-size-main);
     font-weight: var(--bold-style);
     background-color: var(--bg-color-elemetn);
     color: var(--description-color);
-    margin:0px 10px 30px 0px ;
-    overflow: hidden;
+    margin:0px 0px 30px 0px ;
     max-height: min-content;
     display: grid;
     align-self: center;
@@ -87,7 +81,8 @@
 
 @media (max-width: 767px) {
     .header {
-        min-height: 668px;
+        min-width: 100vw;
+        max-height: 668px;
     }
 
     .header__descriotion {
@@ -111,9 +106,7 @@
 }
 
 @media (min-width: 1024px) {
-    .header {
-        min-height: 768px;
-    }
+
 
     .header__heading {
         justify-self: start;

@@ -3,7 +3,7 @@
     display: grid;
     grid-template-columns: 1fr;
     max-inline-size: 100%;
-    font-family: var(--font-main);
+    font-family: var(--font-main ,"IBM Plex mono");
     font-size:var(--font-size-main);
     margin:var(--margin-main);
 }
@@ -36,6 +36,7 @@
     background-color: var(--bg-color-elemetn);
     margin-block: 0px;
     min-width: 100%;
+    font-weight: 400;
 }
 
 .concentration .string-text {
@@ -63,21 +64,21 @@
         margin-top:var(--margin-section-top-desktop);
     }
 
-    .section-odd {
+    .concentration , .hard{
         grid-template-columns: 1fr 2fr;
     }
 
-    .section-odd .section__heading {
+    .concentration .section__heading , .hard .section__heading  {
         grid-column: 1;
         grid-row: 1 / -1;
     }
 
-    .section-odd .content,
-    .section-odd .sub__heading {
+    .concentration .content, .hard .content,
+    .concentration .sub__heading, .hard .sub__heading {
         grid-column: 2;
     }
 
-    .section-even {
+    .warning {
         grid-template-columns: 1fr;
     }
 
@@ -89,11 +90,11 @@
 @media (min-width: 1024px) {
 
 
-    .section-even {
+    .warning {
         grid-template-columns: repeat(3, 1fr);
     }
 
-    .section-even .section__heading {
+    .warning .section__heading {
         grid-column: 1 / -1;
     }
 
