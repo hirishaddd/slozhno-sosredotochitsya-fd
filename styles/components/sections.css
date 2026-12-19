@@ -3,7 +3,7 @@
     display: grid;
     grid-template-columns: 1fr;
     max-inline-size: 100%;
-    font-family: var(--font-main ,"IBM Plex mono");
+    font-family: var(--font-main);
     font-size:var(--font-size-main);
     margin:var(--margin-main);
 }
@@ -15,13 +15,16 @@
     grid-template-columns: 1fr;
 }
 
+.section:not(:first-child) {
+    margin-top: 50px;
+}
+
 .section__heading {
     font-family:inherit;
     font-size:inherit;
     font-weight:var(--bold-style);
     color:var(--color-button-text);
     margin-block: 0px;
-
 }
 
 .content {
@@ -37,6 +40,7 @@
     margin-block: 0px;
     min-width: 100%;
     font-weight: 400;
+    font-size: var(--font-size);
 }
 
 .concentration .string-text {
@@ -49,6 +53,7 @@
 }
 
 .sub__heading {
+    font-size: var(--font-size);
     font-weight: var(--bold-style);
     min-height: min-content;
     align-self: first baseline;
@@ -56,9 +61,7 @@
 
 
 @media (min-width: 768px) {
-    .section:first-child {
-        margin-top: 50px;
-    }
+
 
     .section {
         margin-top:var(--margin-section-top-desktop);

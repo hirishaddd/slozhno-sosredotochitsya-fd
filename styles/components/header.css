@@ -13,11 +13,11 @@
     align-self: center;
     font-size: var(--font-size-modile);
     color: var(--heading-color);
-    font-family: var(--font-main ,"IBM Plex mono");
+    font-family: var(--font-main );
     line-height: var(--line-height-heading);
     text-shadow:4px 4px 0 var(--bg-color-elemetn);
     margin: 0;
-    padding: 0px 10px 10px 0px;
+    padding:10px;
 
 }
 
@@ -35,8 +35,8 @@
     display: grid;
     justify-self: end;
     align-self: center;
-    font-family: var(--font-main ,"IBM Plex mono");
-    padding-top: 10px;
+    font-family: var(--font-main);
+    padding: 10px 10px 0 0;
 }
 
 .header__theme-menu-button {
@@ -67,7 +67,7 @@
 }
 
 .header__descriotion {
-    font-family: var(--font-main ,"IBM Plex mono");
+    font-family: var(--font-main );
     font-size: var(--font-size-main);
     font-weight: var(--bold-style);
     background-color: var(--bg-color-elemetn);
@@ -81,12 +81,12 @@
 
 @media (max-width: 767px) {
     .header {
-        min-width: 100vw;
+        min-width: 100%;
         max-height: 668px;
     }
 
     .header__descriotion {
-        width: 100%;
+        width: 95%;
     }
 
     .header__heading {

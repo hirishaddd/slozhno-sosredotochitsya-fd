@@ -15,19 +15,20 @@
   --line-height-heading:82.5%;
 
   --margin-header:10px 10px 0px 10px;
-  --margin-section-top:50px;
-  --margin-section-custom:80px;
+  --margin-section-top:40px;
+  --margin-section-custom:50px;
   --margin-section-top-desktop:80px;
-  --gap-section-element:20px;
+  --gap-section-element:25px;
   --gap-custom:20px;
   --padding-button:1.5px 13px;
   --gap-button-content:10px;
   --margin-main:0px 10px;
+  --font-size:18px;
 
 
   --text-shadow:4px 4px 0 var(--bg-color-elemetn);
 
-  --font-main:"IBM Plex mono";
+  --font-main:'IBM Plex mono', monospace;
   --font-size-main:18px;
   --bold-style:bold;
   --font-size-modile:clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);

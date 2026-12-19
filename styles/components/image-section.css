@@ -8,7 +8,7 @@
 }
 
 .gallery__heading {
-    font-family: var(--font-main ,"IBM Plex mono");
+    font-family: var(--font-main);
     font-size: var(--font-size-main);
     font-weight: var(--bold-style);
     margin-block: 0;
